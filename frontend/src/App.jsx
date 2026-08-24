@@ -177,7 +177,7 @@ export default function App() {
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-8">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-extrabold text-gray-900 tracking-tight md:text-4xl">
-            AI-Powered Document Summarization
+            Document Summarization
           </h1>
           <p className="mt-3 text-lg text-gray-500 max-w-2xl mx-auto">
             Upload a document and get a clear, concise AI-generated summary and key takeaways in seconds.
